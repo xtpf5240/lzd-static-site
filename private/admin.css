@@ -1,0 +1,22 @@
+﻿.wp35{width:35px;}
+.wp50{width:50px;}
+.wp70{width:70px;}
+.wp80{width:80px;}
+.wp90{width:90px;}
+.wp100{width:100px;}
+.wp120{width:120px;}
+.wp140{width:140px;}
+.wp150{width:150px;}
+.wp160{width:160px;}
+.wp200{width:200px;}
+.wp240{width:240px;}
+.wp300{width:300px;}
+.wp400{width:400px;}
+.wp500{width:500px;}
+.wp600{width:600px;}
+.wp700{width:700px;}
+.guanli textarea{box-sizing:border-box;margin-left:2px;}
+.guanli .delbtn{background:#b20909!important;}
+.guanli .delbtn:hover{background:#f00!important;}
+.page a,.page span{margin:5px;height:30px;line-height:30px;padding:0 10px;}
+.page span{background:#26b99a;display:inline-block;color:#fff;border-radius:3px;}

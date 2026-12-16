@@ -1,0 +1,24 @@
+﻿/*日期插件样式*/
+.DateDiv{ margin:0px; padding:0px; border:1px solid #ccc; padding:5px;font-size:14px; width:210px;background-color:#fbfbfb;}
+ 
+.DateDiv #calendarHour{font-size:12px}/*月select*/
+.DateDiv #calendarMinute{font-size:12px}/*月select*/
+.DateDiv #calendarSecond{font-size:12px}/*月select*/
+.DateDiv .Btn{ padding:5px; text-align:center}
+.DateDiv input[type="button"]{border: 1px solid #eee;background-color:#f2f2f2;height:20px; color:#5a86c7;cursor:pointer;}
+
+.DateDiv .Btn #calendarClear{width:55px; margin:0px 3px;}/*清除*/
+.DateDiv .Btn #calendarToday{width:55px; margin:0px 3px;}/*今天*/
+.DateDiv .Btn #calendarClose{width:55px; margin:0px 3px;}/*关闭*/
+.DateDiv #prevMonth{width:35px;height:20px;}/*上一月按钮*/
+.DateDiv #nextMonth{width:35px;height:20px;}/*下一月按钮*/
+.DateDiv #calendarYear{ font-size:12px; border:1px solid #5a86c7; color:#5a86c7;display:block; float:left; margin-left:5px;  margin-top:3px;  }/*年select*/
+.DateDiv #calendarMonth{font-size:12px; border:1px solid #5a86c7;  color:#5a86c7;display:block; float:right; margin-right:5px; margin-top:3px;  }/*月select*/
+.DateDiv input[type="button"]:hover{ background:#5a86c7; color:#fff; border:1px solid #055d8b}
+
+.DateDiv #calendarTable{ width:100%; border:0px; text-align:center; line-height:22px}/*天数table*/
+.DateDiv #calendarTable th{background-color:#fbfbfb;color:#666666;}/*星期几*/
+.DateDiv #calendarTable td{ border:1px solid #f1f1f1; cursor:pointer; background:#ffffff; color:#5a86c7;}
+.DateDiv #calendarTable td:hover{ background:#0099e9; }
+.DateDiv #calendarTable .seldate td:hover{ background:#0099e9; color:#fff}
+/*日期插件样式*/

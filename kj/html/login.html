@@ -1,0 +1,23 @@
+﻿<div class="login">
+<div class="logbt"><span>用户登录</span></div>   
+<div class="lo">
+<input type="text" class="txt yz no rq" rq="loginname" yz="fk" msg="帐号不能为空" autocomplete="off" />
+<label>请输入用户名/手机号/邮箱</label>
+</div>
+<div class="lo">
+<input type="password" class="txt yz no rq" rq="loginpwd" yz="fk" msg="密码不能为空" />
+<label>请输入登录密码</label>
+</div>
+<div class="lo">
+<input type="text" class="txt yzm yz no rq" yz="sz" rq="loginmode" msg="请输入数字验证码" />
+<label>请输入验证码</label>
+<img alt="点击可刷新验证码" class="yzmimg" onclick="yzmimg(this)" src="kj/images.aspx" />
+</div>
+<div class="lots"><input type="checkbox" rq="loginauto" class="rq" /><label for="Checkbox1">自动登录</label><span></span><a data="zhao1.html" h="mima.aspx" onclick="dzza(this)">找回密码</a><span></span><a data="reg1.html" onclick="dzza(this)" h="zhuce.aspx">立即注册</a></div>
+<div class="lobtn"><input type="button" value="立即登录" purl='kj/pbajax.aspx?act=dl' onclick="ajaxbtn(this)" class="btn5" /></div>
+<div class="coagent" >
+<h5>使用合作网站账号登录：</h5>
+<a target="_blank" class="login-wb" href="/login/wb.html">微博</a><a target="_blank" class="login-wx" href="/login/wx.html">微信</a><a target="_blank" class="login-qq" href="/login/qq.html">QQ</a>
+</div>
+<script src="/private/dla.js" type="text/javascript"></script>
+</div>

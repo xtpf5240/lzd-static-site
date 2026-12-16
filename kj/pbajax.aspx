@@ -1,0 +1,1 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="pbajax.aspx.cs" Inherits="kongjian2_ajax" %>

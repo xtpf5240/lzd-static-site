@@ -1,0 +1,21 @@
+﻿.zxt{position:fixed;top:80px;z-index:19999; width:110px; _position:absolute;_top:expression(eval(document.documentElement.scrollTop+80))}
+.zxt a.close{cursor:handle;position:absolute;top:0px;right:0px; width:30px; height:30px;display:block; background:url(/images/ss.jjj)}/*随便定义一个背景使其在IE中可以显示出来。*/
+.zxt a.zxkf{ width:28px; background:#000; color:#fff; font-size:16px; text-align:center; height:100px; line-height:25px; padding:10px 0px; display:block; position:absolute; top:30px}
+.zxt.fdl{ left:2px;}.zxt.fdr{ right:2px;}
+.zxt.fdl .zxkf{ left:200px;}.zxt.fdr .zxkf{ right:200px;}
+.zxt.fdl.zt0{ left:-200px;}.zxt.fdr.zt0{ right:-200px;}
+.zxt.zt1 .zxkf{ display:none}
+.zxt.w110{width:110px;}.zxt.w160{width:160px;}
+.zxt.bga .zxtbox{background:url(/img/qq/a2.gif) repeat-y;}.zxt.bgb .zxtbox{ background:url(/img/qq/b2.gif) repeat-y;}
+.zxt.bgc .zxtbox{background:url(/img/qq/c2.gif) repeat-y;}.zxt.bgd .zxtbox{ background:url(/img/qq/d2.gif) repeat-y;}
+.zxt.bge .zxtbox{background:url(/img/qq/e2.gif) repeat-y;}.zxt.bgf .zxtbox{ background:url(/img/qq/f2.gif) repeat-y;}
+.zxt.bgg .zxtbox{background:url(/img/qq/g2.gif) repeat-y;}
+.zxt.w160.bga .zxtbox{background:url(/img/qq/ad2.gif) repeat-y;}.zxt.w160.bgb .zxtbox{ background:url(/img/qq/bd2.gif) repeat-y;}
+.zxt.w160.bgc .zxtbox{background:url(/img/qq/cd2.gif) repeat-y;}.zxt.w160.bgd .zxtbox{ background:url(/img/qq/dd2.gif) repeat-y;}
+.zxt.w160.bge .zxtbox{background:url(/img/qq/ed2.gif) repeat-y;}.zxt.w160.bgf .zxtbox{ background:url(/img/qq/fd2.gif) repeat-y;}
+.zxt.w160.bgg .zxtbox{background:url(/img/qq/gd2.gif) repeat-y;}
+.zxtbox{padding:0px 10px;width:90px; height:auto; overflow:hidden;color:#3c3c3c;text-align:left;font-size:12px}
+.w160 .zxtbox{ width:140px}
+.zxtbox a{color:#3c3c3c;vertical-align:middle; height:24px; line-height:24px; display:block; width:100%; overflow:hidden}
+.zxtbox img{ max-width:100%;vertical-align:middle;}
+.zdynr{ padding-top:5px; width:100%; height:auto; overflow:hidden}

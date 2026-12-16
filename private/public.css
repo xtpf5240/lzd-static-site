@@ -1,0 +1,409 @@
+﻿/*------------------------------------------此页面定义公共样式--------------------------------------------------*/
+body,div,dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,textarea,p,blockquote,th,td{padding:0;margin:0;list-style-type:none;vertical-align:middle;-webkit-text-size-adjust: none;}
+dl,dt,dd,ul,ol,li,h1,h2,h3,h4,h5,h6,pre,form,fieldset,input,button,select,option,textarea,p,blockquote,th,td{padding:0;margin:0;}
+div{margin:0 auto;}
+html,body{ width:100%;background:#fff; height:100%;margin:0px;overflow:visible;scroll-behavior: smooth;font-family:'Microsoft YaHei',Candara;}
+body { color:#444;font-family:"Microsoft YaHei"; background:#fff;font-size:14px;line-height:22px;text-align:center;vertical-align:middle;overflow-x:hidden}
+.tra{transition:all 0.3s ease-in-out;}/*使所有元素变化都有过渡效果*/
+.cfx:after,.all:after,.center:after{ content:'\20'; display:block; overflow:hidden; font-size:0px; line-height:0px; height:0px;border:0px;clear:both;}
+.cfx{ clear:both;}
+.cls,.h{ clear:both; font-size:0px; line-height:0px; height:0px;border:0px;overflow:hidden; }
+.h{ height:15px}
+.all{ width:100%;  }
+.center{ max-width:1200px}
+.media.Fullscreen{ display:block; position:fixed; left:0px; top:0px; width:100%; background:#fff; height:100%; z-index:99999}
+
+
+input[type="button"], input[type="submit"], input[type="reset"] {-webkit-appearance: none;}
+textarea {  -webkit-appearance: none;}   
+
+/*Microsoft YaHei*/
+table { border-collapse:collapse; border-spacing:0;padding: 0;} 
+th,td { padding: 0;word-break: break-all; vertical-align:top}
+p{  margin:0px;padding:0px; }
+a{cursor:pointer;color: #555;text-decoration: none;}
+a:link {color: #555;}
+a:hover {color:#348aff;}
+
+.banner100{ width:100%; overflow:hidden; position:relative}
+.banner100 .b1{ width:1920px}
+.banner100 .b2{ width:1920px; position:absolute; left:50%; top:0px; margin-left:-960px; text-align:center}
+img{ border:0; vertical-align:middle; max-width:100%}
+
+/* mytable */
+.mytable a { color: #73adc5; } 
+.mytable th { color: #4f6b72; border: 1px solid #f2f2f2; text-align:left;text-align: left; padding: 3px 0px; text-indent:10px;background: #fafafa; }
+.mytable .c th{ text-align:center; text-indent:0px}
+.mytable .c td{ text-align:center; text-indent:0px}
+.mytable td { border: 1px solid #f2f2f2; background: #fff; vertical-align:middle; padding:6px 3px;color: #4f6b72; }
+.mytable .d td{ border-style:dashed}
+.mytable .c td{ text-align:center; text-indent:0px}
+.mytable .qb td{ border-width:1px 0px 1px 0px}
+
+
+.paginator a {padding: 3px 6px;border:solid 1px #dfdfdf;background:#fff; display:inline-block; margin:3px; white-space:nowrap;  color:#000;cursor:pointer;text-decoration:none;vertical-align:middle}
+.paginator a:visited {padding: 3px 6px; border: solid 1px #dfdfdf; background: #fff; text-decoration: none;vertical-align:middle}
+.paginator .cpb {border:1px solid #1c7ca5;padding: 3px 6px;font-weight:700;color:#fff;background:#2691bf; vertical-align:middle}
+.paginator a:hover {border:solid 1px #1c7ca5;color:#fff;background: #2691bf;text-decoration:none;vertical-align:middle }
+
+
+
+.mytable2 th { border: 0px ; } 
+.mytable2 td { border: 0px; } 
+.mytabble2 input {  vertical-align:middle;}
+ 
+.sctp{ width:230px; display:block; padding-bottom:10px}
+.none{display:none}
+
+
+.yuan
+{
+border-radius: 6px;
+background-image: -moz-linear-gradient(top, rgba(0,0,0,0), rgba(0,0,0,0.2));
+background-image: -webkit-linear-gradient(top, rgba(0,0,0,0), rgba(0,0,0,0.2));
+background-image: -o-linear-gradient(top, rgba(0,0,0,0), rgba(0,0,0,0.2));
+background-image: -ms-linear-gradient(top, rgba(0,0,0,0), rgba(0,0,0,0.2));
+background-image: linear-gradient(top, rgba(0,0,0,0), rgba(0,0,0,0.2));
+-moz-transition: background-color .2s ease-in-out, top .2s ease-in-out;
+-webkit-transition: background-color .2s ease-in-out, top .2s ease-in-out;
+-o-transition: background-color .2s ease-in-out, top .2s ease-in-out;
+-ms-transition: background-color .2s ease-in-out, top .2s ease-in-out;
+transition: background-color .2s ease-in-out, top .2s ease-in-out;
+box-shadow: inset 0px 0px 0px 1px #282828, inset 0px 2px 1px 0px rgba(255,255,255,0.1);
+    }
+.y{border-radius:4px;}
+
+.dh{ width:55px; height:auto; position:fixed;right:0px;bottom:40px; _position:absolute;_top:expression(eval(document.documentElement.scrollTop+390))}
+.dh .li{ width:32px; height:26px; padding:15px 10px; background:#b0b0b0; position:relative; margin-bottom:10px; cursor:pointer}
+.dh .li2{ display:none; position:absolute; right:55px; bottom:0px; z-index:121}
+
+.yy{
+filter:progid:DXImageTransform.Microsoft.Shadow(color=#dddddd,direction=120,strength=4);/*ie*/
+-moz-box-shadow: 0px 2px 10px #dddddd;/*firefox*/
+-webkit-box-shadow: 0px 2px 10px #dddddd;/*safari或chrome*/
+box-shadow:0px 2px 10px #dddddd;/*opera或ie9*/
+}
+.zfimg a{ display:inline-block; margin:5px; border:1px solid #ddd;}
+
+.btn5{ font-size:16px; color:#fff; background:#e54055; width:100%; border:0px; height:36px; line-height:36px; text-align:center;border-radius:4px;cursor:pointer}
+.btn5:hover{ background:#d7495a}
+.yz{ color:#b0b0b0}
+
+input:-webkit-autofill {-webkit-box-shadow: 0 0 0px 1000px white inset;}
+/*登录*/
+.login{ width:300px; text-align:left}
+.login .lo{ width:100%;  margin:5px 0px; height:36px; position:relative;}
+.login .lo.textarea{ height:100px}
+.login .txt{ height:18px; display:block; position:absolute; left:0px; top:0px; z-index:111; width:100%; color:#666; text-indent:10px; background:none;line-height:18px; border:1px solid #B6C0CD; padding:8px 0px; vertical-align:middle;border-radius:3px; box-shadow:inset 1px 1px 2px #DBDBDB}
+.login .lo.textarea .txt{ height:82px}
+.login .txt.yzm{ width:185px}
+.login .txt.reg{ border:1px solid #ff0000}
+.login .yzmimg{ height:36px; position:absolute; right:0px; top:0px}
+.login .lo label{height:18px; display:block; vertical-align:middle; width:100%; color:#999; text-indent:10px;line-height:18px;padding:9px 0px; font-size:14px;}
+.login .lots{ text-align:left; font-size:14px}
+.login .lots span{ padding:0px 15px}
+.login a{ color:#2ec1b2;cursor:pointer}
+.login img{ vertical-align:middle;}
+.login .yzmbtn{ width:100px; height:34px; position:absolute; right:0px; top:0px;line-height:34px; border:1px solid #dfdfdf; background:#f9f9f9; display:block; cursor:pointer; text-align:center;border-radius:5px; font-size:16px; }
+
+.logbt{ background:url(../img/logbt.jpg) repeat-x left center; text-align:center; margin-bottom:20px}
+.logbt span{ background:#fff; font-size:18px; padding:0px 5px; font-weight:bold}
+
+.login .lobtn{width:100%;  margin:5px 0px; }
+.login .lobtn input{ width:100%}
+.login .coagent{ display:none}
+.login .coagent a{margin-right:20px}
+.login .coagent a.login-wb{ padding-left:18px; display:none;  background:url(../img/login-wb.png) no-repeat left center}
+.login .coagent a.login-wx{ padding-left:18px; display:none;  background:url(../img/login-wx.png) no-repeat left center}
+.login .coagent a.login-qq{ padding-left:18px; display:none;  background:url(../img/login-qq.png) no-repeat left center}
+
+
+.users2{ padding:30px 0px; text-align:left}
+.users2 .li{ padding:15px 0px; padding-left:60px; border-bottom:1px solid #ddd; height:36px; line-height:36px; position:relative}
+.users2 .li i{ display:block; width:36px; height:36px; position:absolute; left:10px; top:15px}
+.users2 .li strong{ font-size:15px; color:#097ecd; display:inline-block; width:175px}
+.users2 .li span{ color:#888; font-size:13px}
+.users2 .li a{ display:block; width:80px; height:36px; font-size:15px; position:absolute; right:10px; top:15px}
+.users2 .li a.bangding{ color:#23991e}
+.users2 .li a.jiebang{ color:#272636}
+.users2 .li a img{ width:36px; height:36px; padding-right:10px}
+
+/*控件*/
+input[type="checkbox"]{ _vertical-align:-1px; vertical-align:-2px; margin-right:3px;}
+input[type="radio"]{  _vertical-align:-1px; vertical-align:-2px;  margin-right:3px;}
+
+.button{ border:0px; padding:0px; cursor:pointer}
+.button:hover{ color:#a9a9a9}
+.inp-txt{ height:18px; line-height:18px; border:1px solid #B6C0CD; padding:4px 5px; vertical-align:middle;border-radius:3px; box-shadow:inset 1px 1px 2px #DBDBDB}
+.inp-date{ background:url(../img/ico_date.png) 98% center no-repeat; }
+.inp-error{ border-color:#f00}
+.select{ height:28px; line-height:28px;}
+
+.btn60{	display:inline-block;width:60px;height:20px;line-height:20px;background:url(../img/btn60.png) no-repeat;text-align:center;	vertical-align:middle;	color:#53667F;box-shadow:1px 1px 2px #DBDBDB}
+.btn80{display:inline-block;width:80px;	height:28px;line-height:28px;background:url(../img/btn80.png) no-repeat;text-align:center;vertical-align:middle;color:#5F7292;}
+.btn100{display:inline-block;width:100px;height:30px;line-height:30px;background:url(../img/btn_appcreat.png) no-repeat;text-align:center;vertical-align:middle;color:#fff;}
+.btn100:hover{color:#fff;}
+.btn120{display:inline-block;width:120px;height:28px;line-height:28px;background:url(../img/btn120.png) no-repeat;text-align:center;vertical-align:middle;color:#5F7392;box-shadow:1px 1px 2px #DBDBDB}
+.btn122{display:inline-block;width:122px;height:28px;line-height:28px;background:url(../img/btn122.png) no-repeat;text-align:center;vertical-align:middle;color:#fff;box-shadow:1px 1px 2px #DBDBDB}
+
+.new1{ padding:0px 10px; text-align:left;}
+.new1 .b{padding:10px 0px; border-bottom:1px dashed #b0b0b0;}
+.new1 .b .b1{ padding-right:120px;position:relative;font-size:15px; color:#595959; line-height:25px}
+.new1 .b .time{ width:100px;position:absolute; right:0px; top:0px; font-size:15px; color:#ff5723}
+.new1 .b .nr{ text-indent:2em; color:#787878; padding-top:10px; font-size:12px}
+
+.new2 .b{ float:left; margin:10px 3px; width:180px}
+.new2 .b .img{width:178px; height:146px; border:1px solid #dfdfdf}
+.new2 .b img{ width:178px; height:146px}
+.new2 .b .na1{ width:180px; height:25px; line-height:25px; text-align:center}
+.new2 .b .na1 a{ font-size:14px;}
+
+.mbxdh{ color:#8c8c8c; height:50px; font-size:13px; line-height:50px; text-align:left}
+.mbxdh a,.mbxdh span{ color:#8c8c8c; margin-left:3px; margin-right:5px}
+.fl{ width:990px; font-size:14px; position:relative; line-height:25px; padding:19px; padding-left:89px; border:1px solid #ccc; text-align:left; background:#fff}
+.fl strong{ position:absolute; left:0px; display:inline-block; text-align:right; width:70px; top:20px}
+.fl a{ display:inline-block; padding:0px 12px; color:#636363; margin-right:8px; margin-bottom:8px}
+.fl a:hover,.fl a.sel{ background:#ef336e;border-radius:6px; color:#fff; }
+
+/*--分页样式--*/
+.page{position:relative;padding:15px 0px; height:30px; line-height:28px; width:100%; text-align:center}
+.page small{ display:block; position:absolute; left:0px; top:15px; font-size:14px; color:#232323}
+.page small i{ padding:0px 5px}
+.page a{border:1px solid #ccc;background:#fff; color:#000; margin:0px 3px; padding:0px 8px;display:inline-block;cursor:pointer;text-decoration:none;vertical-align:middle}
+.page span{border:1px solid #f2a428;background:#f2a428; color:#fff; margin:0px 3px; padding:0px 8px;font-weight:700; display:inline-block; vertical-align:middle}
+.page a:hover{border:1px solid #f2a428;background: #f2a428;color:#fff;}
+ @media only screen and (max-width: 400px)
+ {
+    .page{ padding-left:0px; text-align:center}
+    .page .num,.page small{ display:none}
+ }
+
+.ajaxts{ width:100%; text-align:center; height:150px; line-height:150px; font-size:20px; color:#888}
+.splist .li{ float:left; margin:10px; width:198px; border:1px solid #dfdfdf}
+.splist .li a.sp{width:198px; display:block}
+.splist .li a.sp img{ width:198px; height:146px}
+.splist .li a.sp span{ width:198px; display:block; overflow:hidden; font-size:14px; height:25px; line-height:25px; text-align:center}
+.splist .li .jg{ height:30px; position:relative; text-align:left; text-indent:15px; font-size:16px; color:#ff6600}
+.splist .li .jg i{ font-size:20px; position:absolute; right:20px; top:0px; text-indent:0px; cursor:pointer}
+
+
+.zkxx1{ padding:29px; width:515px; padding-left:554px; position:relative; background:#fff; border:1px solid #ccc; text-align:left}
+.zkxx1 .tp{ position:absolute; left:30px; top:30px; width:480px; height:320px; background:#aaa}
+.zkxx1 h1{ height:66px; line-height:66px; color:#323234; font-weight:500}
+.zkxx1 .fsts{ height:30px; font-size:14px; color:#9b9a98; line-height:30px}
+.zkxx1 .fsts span{ font-size:28px; color:#ff6800}
+.zkxx1 .fsts i{ padding:0px 10px}
+.zkxx1 .fsts a{ height:22px; line-height:22px; color:#fff; padding:0px 15px; background:#3598db; border-bottom:4px solid #2e88c4; border-top:4px}
+.zkxx1 .zkpf{ display:inline-block; width:185px; margin:0px; height:30px; background:url(../img/pfb.jpg)}
+.zkxx1 .zkpf span{ display:inline-block; width:37px; margin:0px; height:30px; background:url(../img/pfa.jpg)}
+
+.xx2{ margin-top:25px; padding-top:25px; position:relative; border-top:1px dashed #f3f3f3}
+.xx2 a.gwcadd{ display:block; height:35px; line-height:35px; width:200px; margin-left:23px; background:#ef336e; color:#fff; font-size:15px;border-radius:15px; text-align:center; margin-top:6px; }
+
+
+
+.xx2 div{ width:95px; color:#333333; cursor:pointer;text-align:right; position:relative; font-size:14px; line-height:30px; padding-right:420px}
+.xx2 div span{ color:#99999b}
+.xx2 div .bg1{ background:url(../img/ss1.jpg) no-repeat left center; padding-left:16px}
+.xx2 div .bg2{ background:url(../img/ss2.jpg) no-repeat left center; padding-left:16px}
+.xx2 div .bg3{ background:url(../img/ss3.jpg) no-repeat left center; padding-left:16px}
+.xx2 div .bg4{ background:url(../img/ss4.jpg) no-repeat left center; padding-left:16px}
+.xx2 div .bg5{ background:url(../img/ss5.jpg) no-repeat left center; padding-left:16px}
+.xx2 div div{ position:absolute; left:100px; top:0px; text-align:left; width:380px; padding:0px}
+.xx2 div div strong{ font-size:19px; color:#fe6500}
+
+.xx2 div:hover .bg1{ background:url(../img/sss1.jpg) no-repeat left center; padding-left:16px}
+.xx2 div:hover .bg2{ background:url(../img/sss2.jpg) no-repeat left center; padding-left:16px}
+.xx2 div:hover .bg3{ background:url(../img/sss3.jpg) no-repeat left center; padding-left:16px}
+.xx2 div:hover .bg4{ background:url(../img/sss4.jpg) no-repeat left center; padding-left:16px}
+.xx2 div:hover .bg5{ background:url(../img/sss5.jpg) no-repeat left center; padding-left:16px}
+
+.xx2 .ewm{ width:116px;position:absolute; padding:0px; right:0px; top:50%; margin-top:-58px}
+.xx2 .ewm img{ width:100px; padding:7px; border:1px solid #e0e0e0}
+
+.zkxx2{ width:100%; text-align:left}
+.zkxx2 .zkxx2_1{ width:810px; border:1px solid #ccc; float:left}
+.zkxx2 .zkxx2_2{ width:270px; border:1px solid #ccc; float:right}
+.zkxx2_1 .qh{ height:40px; line-height:40px; border-bottom:1px solid #ccc}
+.zkxx2_1 .qh span{ border-right:1px solid #ccc; display:inline-block; height:40px; border-bottom:1px solid #ccc; margin-bottom:-1px; cursor:pointer; padding:0px 15px; font-size:15px}
+.zkxx2_1 .qh span.sel{ background:#fff; color:#ef336d; border-bottom:1px solid #fff}
+.zkxx2_1 .jj{ padding:25px; width:760px; text-align:left; min-height:300px; display:none; background:#fff}
+.zkxx2_1 #baidumap{ width:760px; height:520px}
+.zkxx2_2 .tlsj{ padding:15px; width:240px; background:#fff}
+.zkxx2_2 .tlsj a{ display:block; margin-bottom:15px}
+.zkxx2_2 .tlsj span{ display:block; height:30px; line-height:30px; font-size:15px; text-align:center; width:240px; overflow:hidden}
+
+.defbt3{ height:40px; line-height:40px; border-bottom:1px solid #ccc; font-size:18px; color:#000; text-align:left; text-indent:15px}
+
+/*会员中心样式*/
+ 
+.userli2 { width:300px; margin-left:0px}
+.userli2 input{ width:100%; background:#f7f7f7; border:1px solid #e1e1e1; color:#444; line-height:36px; margin-top:8px; padding-left:10px; }
+.userli2 input{-webkit-box-sizing: border-box;-moz-box-sizing: border-box;box-sizing: border-box;font-family:inherit;}
+.userli2 input[type=button], input[type=submit], input[type=file], button { cursor: pointer; -webkit-appearance: none; } 
+.userli2  input,img{vertical-align:middle;}  
+.userli2 input::-webkit-input-placeholder { color:#a9a9a9 }
+.mob_btn{ display:block;  width:300px; margin:10px 0px ; border:0px; height:35px; line-height:35px; background:#eb6100; color:#fff; font-size:16px;border-radius:3px;}
+
+
+@media screen and (max-width: 769px) {
+.userli2{width:100%;margin:auto}
+.mob_btn{width:100%;margin:10px auto}
+    }
+
+/*会员中心样式*/
+
+.yzmimg{ cursor:pointer}
+.lg{ width:310px; height:auto; padding:50px; border:1px solid #d9d9d9;border-radius:4px; display:none; position:absolute; z-index:49999; background:#fff}
+.lg .close{ position:absolute; right:-10px; top:-10px; cursor:pointer}
+
+.qqts{ font-size:14px; color:#888; text-align:center; padding-bottom:10px}
+.qqts span{ color:#1365c2; padding:0px 4px}
+.qqts strong{ color:#ff0000}
+
+.gundong{ position:relative;}
+.gundong .gd{ position:relative; overflow:hidden}
+.gundong .gdbox{ width:9000px;}
+.gundong .prevSpan{ display:block; width:38px; color:#873736;  height:74px; line-height:74px; text-align:center; font-size:50px; position:absolute; left:-50px; top:50%; margin-top:-37px}
+.gundong .nextSpan{ display:block; width:38px; color:#873736;  height:74px; line-height:74px; text-align:center; font-size:50px; position:absolute; right:-50px; top:50%; margin-top:-37px}
+.gundong .prevSpan:hover{cursor:pointer; color:#b70200}
+.gundong .nextSpan:hover{cursor:pointer; color:#b70200}
+
+.bai{color:#fff}
+.bai a{color:#fff}
+.bai a:hover{color:#a0d12c}
+.pr{position:relative}
+.pa{position:absolute}
+
+.botmenu{ display:none; height:32px; padding:6px 0px; width:100%; z-index:9999; background:#1f2a9f;  text-align:center; position:fixed; bottom:0px; left:0px}
+.botmenu>div{ width:25%; height:32px;float:left;color:#535353; position:relative;}
+.botmenu>div>a{  height:32px; line-height:32px; vertical-align:middle; font-size:14px; width:90%; margin:0px auto; display:block}
+.botmenu>div>a>img{ width:20px; padding-right:4px; padding-bottom:3px}
+.botmenu i{padding-right:4px}
+
+
+  .upimg-box div{box-sizing:border-box;}
+        .upimg-box ul {padding: 0;list-style-type: none;margin: 0;}
+        .upimg-box {width: calc(100% - 10px); text-align: left;outline: none;padding: 5px;overflow-y: auto; background:#f9f9f9}
+        .upimg-box li {width:calc( 33.333%);height:calc(100%);display: inline-block;box-sizing: border-box;padding:5px;;background:#fff}
+        .upimg-box li>div{position: relative;overflow: hidden;height:100%;}
+     
+        .upimg-box li.upfile-btn i{border: 1px solid #eee;box-sizing:border-box; font-size:15vw; width:calc(100% - 2px); height:25vw; line-height:25vw; text-align:center;color:#888}
+        .upimg-box a.close {position: absolute;color: #fff;border-radius: 50%; font-size:12px; border: 1px solid #fff;background: rgba(0,0,0,.2);right: 10px;top: 10px;padding:5px;line-height:9px;}
+        .upimg-box a.setfm {position: absolute;color: #fff;background: rgba(0,0,0,.5);padding: 5px;width: 100%;bottom: -32px;left: 0;text-align: center;box-sizing:border-box;}
+        .upimg-box img {width: 100%;height: 100%;display:block;object-fit: cover;}
+       
+
+/*------------------------------------------此页面定义公共样式--------------------------------------------------*/
+*{box-sizing:border-box;outline:none;}
+html,body{scroll-behavior:smooth;}
+a,a.link,a:hover{text-decoration:none;outline:none;color:#555;}
+.ellipsis{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.ellipsis2{display: -webkit-box;-webkit-box-orient: vertical;-webkit-line-clamp: 3;overflow: hidden;}
+.hybtn{display:flex;justify-content:center;align-items:center;}
+.hide{display:none;}
+.page{height:auto;}
+.page a:not([href]),.page a:not([href]):hover{color:#ccc;border-color:#ccc;display:none;}
+.bg{background-size:cover;background-position:center;background-repeat:no-repeat;}
+.nowrap{white-space:nowrap;}
+.tab{display:table;}
+.tab>div{display:table-cell;}
+.ww{position:fixed;width:0;}
+.pad30{padding:30px;}
+.pad20{padding:20px;}
+.pad15{padding:15px;}
+.pad12{padding:12px;}
+.pad10{padding:10px;}
+.pad5{padding:5px;}
+.padt30{padding:30px 0;}
+.padt20{padding:20px 0;}
+.padt15{padding:15px 0;}
+.padt12{padding:12px 0;}
+.padt10{padding:10px 0;}
+.padt5{padding:5px 0;}
+.padl30{padding:0 30px;}
+.padl20{padding:0 20px;}
+.padl15{padding:0 15px;}
+.padl12{padding:0 12px;}
+.padl10{padding:0 10px;}
+.padl5{padding:0 5px;}
+.mart20{margin-top:20px;}
+.mart15{margin-top:15px;}
+.mart10{margin-top:10px;}
+.mart5{margin-top:5px;}
+.marr20{margin-right:20px;}
+.marr15{margin-right:15px;}
+.marr10{margin-right:10px;}
+.marr5{margin-right:5px;}
+.marb20{margin-bottom:20px;}
+.marb15{margin-bottom:15px;}
+.marb10{margin-bottom:10px;}
+.marb5{margin-bottom:5px;}
+.marl20{margin-left:20px;}
+.marl15{margin-left:15px;}
+.marl10{margin-left:10px;}
+.marl5{margin-left:5px;}
+.w100{width:100%;}
+.w50{width:50%;}
+.w25{width:25%;}
+.h100{height:100%;}
+.bor-r20{border-radius: 20px;}
+.bor-r15{border-radius: 15px;}
+.bor-r12{border-radius: 12px;}
+.bor-r10{border-radius: 10px;}
+.al{text-align: left;}
+.ac{text-align: center;}
+.ar{text-align: right;}
+.fle{float: left;}
+.fri{float: right;}
+.fn{float:none;}
+.show-f{display: flex;}
+.show-i{display: inline;}
+.show-b{display: block;}
+.show-if{display: inline-flex;}
+.show-ib{display: inline-block;}
+.overhide{overflow: hidden;}
+.cfx::after{content:"";clear: both;width:0;height:0;}
+.pr{position: relative;}
+.pa{position: absolute;}
+.pf{position: fixed;}
+.f16{font-size: 16px;}
+.f14{font-size: 14px;}
+.f13{font-size: 13px;}
+.f12{font-size: 12px;}
+.fe20{font-size: 2em;}
+.fe18{font-size: 1.8em;}
+.fe16{font-size: 1.6em;}
+.fe15{font-size: 1.5em;}
+.fe14{font-size: 1.4em;}
+.fe13{font-size: 1.3em;}
+.fe12{font-size: 1.2em;}
+.fe11{font-size: 1.1em;}
+.sha-in{box-shadow: 0 1px 3px rgba(0,0,0,.1) inset;}
+.sha-b{box-shadow: 0 1px 3px rgba(0,0,0,.1);}
+
+@media screen and (min-width: 360px) {
+    .ww{width:360px;}
+}
+@media screen and (min-width: 400px) {
+    .ww{width:400px;}
+}
+@media screen and (min-width: 450px) {
+    .ww{width:450px;}
+}
+@media screen and (min-width: 576px) {
+    .ww{width:576px;}
+}
+@media screen and (min-width: 768px) {
+    .ww{width:768px;}
+}
+@media screen and (min-width: 992px) {
+    .ww{width:992px;}
+}
+@media screen and (min-width: 1200px) {
+    .ww{width:1200px;}
+}
+@media screen and (min-width: 1230px) {
+    .ww{width:1230px;}
+    .layui-container {width: 1230px;}
+}

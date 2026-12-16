@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html >
+
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+    <title>黑羽网络地图展示</title>
+</head>
+<script charset="utf-8" src="https://map.qq.com/api/gljs?v=1.exp&key=OB4BZ-D4W3U-B7VVO-4PJWW-6TKDJ-WPB77"></script>
+<style type="text/css">
+    html,
+    body {
+        height: 100%;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    #container {
+        width: 100%;
+        height: 100%;
+    }
+ 
+</style>
+
+<script>
+    function GetUrl(url, name) {
+    //获取URL地址中参数的值
+  
+    var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)");
+    var r = window.location.search.substr(1).match(reg);
+     
+    if (url != "") { r = url.match(reg); }
+    if (r != null) return unescape(r[2]); return "";
+}
+</script>
+
+<body>
+    <div id="container"></div>
+    
+    <script>
+        
+        var weizhi = GetUrl("", "weizhi"); 
+        var arr = new Array();
+        var arr = weizhi.split(',');
+        var name = GetUrl("", "name"); 
+        var dz = GetUrl("", "dz"); 
+        alert(name);
+         
+        var centerInfo = document.getElementById("centerInfo");
+        var marker = null;
+        var center = new TMap.LatLng(arr[0],arr[1]);//设置中心点坐标
+        //初始化地图
+        var map = new TMap.Map("container", {
+            center: center
+        });
+
+     if (!marker) {
+                marker = new TMap.MultiMarker({
+                    id: 'marker-layer',
+                    map: map,
+                    styles: {
+                        "marker": new TMap.MarkerStyle({
+                            "width": 23,
+                            "height": 26,
+                            "anchor": { x: 11, y: 20 },
+                            "src": '/img/weizhi.png'
+                        })
+                    },
+                    geometries: [{
+                        "id": 'demo',
+                        "styleId": 'marker',
+                        "position": new TMap.LatLng(arr[0],arr[1]),
+                        "properties": {
+                            "title": "marker"
+                        }
+                    }]
+                });
+        }
+
+          var infoWindow = new TMap.InfoWindow({
+                map: map,
+                position: new TMap.LatLng(arr[0],arr[1]),
+                offset: { x: -2, y: -22 } //设置信息窗相对position偏移像素
+            });
+
+        infoWindow.close();//初始关闭信息窗关闭
+
+            //监听标注点击事件
+            marker.on("click", function (evt) {
+                //设置infoWindow
+                infoWindow.open(); //打开信息窗
+                infoWindow.setPosition(evt.geometry.position);//设置信息窗位置
+                infoWindow.setContent(name+"<br>"+dz);//设置信息窗内容
+            })
+
+        ////创建marker事件
+        //function createMarker() {
+           
+        //}
+        ////移除marker事件
+        //function removeMarker() {
+        //    if (marker) {
+        //        marker.setMap(null);
+        //        marker = null;
+        //    }
+        //}
+    </script>
+</body>
+
+</html>

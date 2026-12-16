@@ -1,0 +1,152 @@
+﻿.gwcli label{ cursor:pointer; padding-left:5px}
+.gwcjjs{ width:130px}
+.gwcjjs img{ vertical-align:middle; padding:0px 2px; cursor:pointer}
+.gwcjjs .shu{height:18px; text-align:center; line-height:18px; border:1px solid #B6C0CD; width:35px; padding:0px 5px; vertical-align:middle;border-radius:3px; box-shadow:inset 1px 1px 2px #DBDBDB}
+.gwcdel{ vertical-align:middle; cursor:pointer}
+.gwcli .kc{ color:#00ffb4}
+.gwcli .xj{ color:#ff2a00}
+
+
+a.gwa1{ width:55px; height:20px; text-align:center; line-height:20px; color:#fff; display:inline-block; padding:9px 31px 9px 9px; background:url(/img/s1.gif) no-repeat left center}
+a.gwa2{ width:55px; height:20px; text-align:center; line-height:20px; color:#fff; display:inline-block; padding:9px 31px 9px 9px; background:url(/img/s2.gif) no-repeat left center}
+a.gwa3{ width:55px; height:20px; text-align:center; line-height:20px; color:#fff; display:inline-block; padding:9px 31px 9px 9px; background:url(/img/s3.gif) no-repeat left center}
+
+a.gwa4{ width:68px; height:20px; text-align:center; line-height:20px; color:#fff; display:inline-block; padding:9px 31px 9px 9px; background:url(/img/tjdd.jpg) no-repeat left center}
+a.gwa5{ width:68px; height:20px; text-align:center; line-height:20px; color:#fff; display:inline-block; padding:9px 31px 9px 9px; background:url(/img/fhgwc.jpg) no-repeat left center}
+
+
+
+.dddbt{ height:28px; line-height:28px; text-align:left; padding-bottom:30px; border-bottom:1px solid #ddd; font-size:18px; font-family:宋体; color:#b8b8b8}
+.dddbt span{ padding-right:30px}
+.dddbt span.sel{ color:#000; font-weight:600}
+
+.dddbt2{ width:1000px; height:120px; background:#f3f3f3; position:absolute; left:0px; bottom:0px}
+.dddbt2 a{ display:block; width:100px; height:30px; text-align:center; line-height:30px; color:#fff; background:#000; font-size:15px; position:absolute; right:50px; top:45px}
+
+.orderlx{ height:40px; line-height:40px;border-bottom:2px solid #e8e8e8; position:relative; margin-bottom:15px}
+.orderlx a{ display:inline-block; height:40px; font-size:16px; padding:0px 20px; color:#111; font-weight:700; border-bottom:2px solid #e8e8e8; margin-bottom:-2px}
+.orderlx a.sel{ color:#ff6000; border-bottom:2px solid #ff6000}
+.orderlx a span{font-weight:400; color:#ff6000; padding-left:6px}
+
+.orderbt{ background:#f5f5f5; height:38px; line-height:38px; text-align:right; border:1px solid #e8e8e8; margin-bottom:15px}
+.orderbt span{ display:inline-block; text-align:center; padding:0px 4px; color:#3c3c3c; font-size:14px}
+
+.orderlist{ text-align:left}
+.orderlist .item{ border:1px solid #e8e8e8; margin-bottom:10px; color:#333333}
+.orderlist .item .title{ border-bottom:1px solid #ececec; background:#f1f1f1;width:100%;  height:42px; line-height:42px; text-indent:15px; text-align:left; position:relative}
+.orderlist .item .title .cbk{ padding-left:18px; background:url(/img/ckb0.jpg) no-repeat left center}
+.orderlist .item .title .cbk.sel{ background:url(/img/ckb1.jpg) no-repeat left center}
+.orderlist .item .title span{ margin-left:100px}
+.orderlist .item .title a{ display:block; height:16px; line-height:16px; width:16px; background:url(/img/del.png); position:absolute; right:20px; top:14px}
+
+.orderlist .item .orbox{ position:relative; padding-right:310px; min-height:100px;}
+.orderlist .item .ddxx{ width:310px; height:100%; position:absolute; right:0px; top:0px}
+.orderlist .item .ddxx div{ width:33%; border-left:1px solid #ececec; height:100%; float:left; text-align:center;}
+.orderlist .item .ddxx div p{ padding:10px 5px}
+
+.orderlist .item .gwcsp{ width:100%}
+.orderlist .item .gwcsp .li{ border-bottom:1px solid #ececec; padding:10px 220px 10px 120px; min-height:80px; position:relative}
+.orderlist .item .gwcsp .li:last-child{ border-bottom:0px}
+.orderlist .item .gwcsp .li .img{ width:100px; height:80px; position:absolute; left:10px; top:10px;text-align:center}
+.orderlist .item .gwcsp .li .img img{ max-height:80px; max-width:100px}
+.orderlist .item .gwcsp .li .na a{ color:#3c3c3c; font-size:14px}
+.orderlist .item .gwcsp .li .cz{ width:95px; text-align:center; right:0px; top:10px; position:absolute}
+.orderlist .item .gwcsp .li .sl{ width:40px; text-align:center; right:95px; top:10px; position:absolute}
+.orderlist .item .gwcsp .li .dj{ width:70px; text-align:center; right:140px; top:10px; position:absolute}
+.orderlist a.fka{ display:inline-block; margin-bottom:4px; border-radius:3px; width:78px; height:28px; line-height:28px; text-align:center; color:#fff; font-size:15px; background:#ff6e17}
+.orderlist a.fka:hover{ background:#f55c00}
+.orderlist a.sha{ display:inline-block; margin-bottom:4px; border-radius:3px; width:78px; height:28px; line-height:28px; text-align:center; color:#fff; font-size:15px; background:#66b6ff}
+.orderlist a.sha:hover{ background:#4a96dc}
+.orderlist a.tha{ display:inline-block; margin-bottom:4px; border-radius:3px; width:78px; height:28px; line-height:28px; text-align:center; color:#fff; font-size:15px; background:#ff1100}
+.orderlist a.tha:hover{ background:#fff100; color:#111}
+
+.orderlist a.pja{ display:inline-block; margin-bottom:4px; border-radius:3px; width:52px; height:26px; line-height:26px; text-align:center; color:#444; font-size:15px;  border:1px solid #dfdfdf}
+.orderlist a.pja:hover{ border:1px solid #ff6000; color:#ff6000}
+.orderlist .item:hover{ border:1px solid #bfbfbf; cursor:pointer}
+
+.gwclist{ text-align:left;border:1px solid #ececec;}
+.gwclist .gwcli{ border-bottom:1px solid #ececec; padding:10px 430px 10px 150px; background:url(/img/ckb0.jpg) no-repeat 13px 15px; min-height:80px;position:relative}
+.gwclist .gwcli.sel{ background:#fff url(/img/ckb1.jpg) no-repeat 13px 15px;}
+.gwclist .gwcli.disabled{ background:#fff url(/img/ckb2.jpg) no-repeat 13px 15px;}
+.gwclist .gwcli:last-child{ border-bottom:0px}
+.gwclist .gwcli .img{ width:100px; height:80px; position:absolute; left:40px; top:10px;text-align:center;}
+.gwclist .gwcli .img img{ max-width:100px; max-height:80px}
+.gwclist .gwcli .na a{ color:#3c3c3c; font-size:14px}
+.gwclist .gwcli .cz{ width:90px;right:0px;  text-align:center;top:10px; position:absolute;}
+.gwclist .gwcli .je{ width:110px;right:90px; top:10px; position:absolute; color:#ff4400; font-weight:600}
+.gwclist .gwcli .sl{ width:110px;right:200px; top:10px; position:absolute;}
+.gwclist .gwcli .dj{ width:110px;right:310px; top:10px; position:absolute; color:#222; font-weight:600}
+
+.gwcjjs img{ vertical-align:middle; padding:0px 1px; cursor:pointer}
+.gwcjjs .shu{height:18px; text-align:center; line-height:18px; border:1px solid #B6C0CD; width:28px; padding:0px 2px; vertical-align:middle;border-radius:3px; box-shadow:inset 1px 1px 2px #DBDBDB}
+.gwcdel{ vertical-align:middle; cursor:pointer}
+.gwcli .kc{ color:#00ffb4}/*购物车显示商品库存*/
+.gwcli .xj{ color:#ff2a00}/*购物车显示商品下架*/
+
+.sclist{ text-align:left;border:1px solid #ececec;}
+.sclist .li{ border-bottom:1px solid #ececec; padding:10px 430px 10px 130px;min-height:80px;position:relative}
+.sclist .li:last-child{ border-bottom:0px}
+.sclist .li .img{ width:80px; height:80px; position:absolute; left:10px; top:10px;text-align:center;}
+.sclist .li .na a{ color:#3c3c3c; font-size:14px}
+.sclist .li .cz{ width:90px;right:0px;  text-align:center;top:10px; position:absolute;}
+.sclist .li .sj{ width:210px;right:90px; top:13px; position:absolute;font-weight:600}
+.sclist .li .dj{ width:100px;right:310px; top:13px; position:absolute; color:#ff4400; font-weight:600}
+
+.bglist{ text-align:left;border:1px solid #ececec;}
+.bglist .bgbt{ height:40px; line-height:40px; text-indent:25px; font-size:17px; color:#666; border-bottom:1px solid #ececec}
+.bglist .bgxx{ padding:25px}
+.bglist .bgxx .li{line-height:22px; padding:5px 0px; padding-left:240px; position:relative; border-left:1px solid #f1f1f1;}
+.bglist .bgxx .li>b{ display:block; width:9px; height:9px; border-radius:50%; background:#dfdfdf; position:absolute; left:-5px; top:7px;}
+.bglist .bgxx .li>span{ position:absolute; left:25px; top:0px}
+.bglist .bgxx .li>span strong{ display:block; width:80px; position:absolute; left:0px; top:0px}
+.bglist .bgxx .li>span b{ display:block; position:absolute; width:50px; left:81px; top:0px}
+.bglist .bgxx .li>span span{ display:block; width:80px; position:absolute; left:131px; top:0px}
+.bglist .bgxx .li:last-child{ color:#ff5500}
+.bglist .bgxx .li:last-child>b{ background:#ff5500}
+.bglist .bgxx2{ padding:25px}
+.bglist .bgxx2 .li{ width:30%; float:left;}
+
+.bgzt{width: 852px; height:100px;margin: 15px auto;overflow: hidden;background: url(/img/bgxx.png) no-repeat 4px -110px;}
+.bgzt .z1,.bgzt .z2,.bgzt .z3,.bgzt .z4{ background-image:url(/img/bgxx.png); height:100px; background-repeat:no-repeat; background-position:1000px 0px;color: #ff5a00; width:257px; float:left}
+.bgzt .z4{ width:80px}
+.bgzt.bgzt1 .z1,.bgzt.bgzt2 .z1,.bgzt.bgzt3 .z1,.bgzt.bgzt4 .z1{ background-position:4px 3px}
+.bgzt.bgzt2 .z2,.bgzt.bgzt3 .z2,.bgzt.bgzt4 .z2{ background-position:-253px 3px}
+.bgzt.bgzt3 .z3,.bgzt.bgzt4 .z3{ background-position:-515px 3px}  
+.bgzt.bgzt4 .z4{ background-position:-765px 3px;}
+
+.ddpj{ border:1px solid #ececec; text-align:left}
+.ddpj .li{ border-bottom:1px solid #ececec; padding:15px}
+.ddpj .li .pjsp{ width:200px; float:left; padding:0px 40px}
+.ddpj .li .pjsp img{ display:block; padding-bottom:15px}
+.ddpj .li .pjsp a{ color:#f45d70; font-size:14px}
+.ddpj .li .pjr{ float:left; width:500px}
+.ddpj .fbpl{ border:0px; background:#4d83e6; margin:15px auto; display:block; cursor:pointer; width:140px; height:33px; border-radius:8px; color:#fff; font-size:13px}
+.ddpj .fbpl:hover{ background:#3e76dd}
+.ddpjbtn {float:left; margin-top:5px; margin-left:10px;height:18px;width:130px;cursor: pointer}
+.ddpjbtn em{display:block; float:left;background:url(/img/pf16.png) repeat-x 0 -21px; margin-right:10px;overflow:hidden;vertical-align:top;height:18px; width:16px;}
+.ddpjbtn em.s{background:url(/img/pf16.png) repeat-x 0 0}
+
+.mr td .mrb1,.mr td .mrb0{ display:none}
+.mr:hover td span.mrb0{ display:block}
+
+.dizhisel .bt{ height:38px; line-height:38px; border-bottom:1px solid #dfdfdf; text-align:left; position:relative}
+.dizhisel .bt b{ font-size:15px}
+.dizhisel .bt a{ position:absolute; right:5px; top:0px; color:#3faefb}
+.dizhisel .li{ padding-left:80px; font-size:13px; cursor:pointer; height:28px; line-height:28px; margin-bottom:4px;  margin-top:4px; position:relative}
+.dizhisel .li span{ padding:0px 3px}
+.dizhisel .li em{ color:#888; font-weight:600; font-style:normal}
+.dizhisel .li strong{ display:none}
+.dizhisel .li:hover{ background:#fff0e8}
+.dizhisel .li.sel{ padding-top:4px; padding-bottom:4px; background:#fff0e8; border:1px solid #ff4400; font-size:14px; font-weight:700}
+.dizhisel .li.sel strong{ display:block; color:#ff4400; position:absolute; left:10px; top:4px; padding-left:18px; background:url(/img/dizhi.png) no-repeat left center}
+
+.dizhisel .li2{ padding-left:80px; display:none; font-size:13px; cursor:pointer; height:28px; line-height:28px; margin-bottom:4px;  margin-top:4px; position:relative}
+.dizhisel .li2 span{ padding:0px 3px}
+.dizhisel .li2 strong{ display:none}
+.dizhisel .li2:hover{ background:#fff0e8}
+.dizhisel .li2.sel{ padding-top:4px; padding-bottom:4px; background:#fff0e8; border:1px solid #ff4400; font-size:14px; font-weight:700}
+.dizhisel .li2.sel strong{ display:block; color:#ff4400; position:absolute; left:10px; top:4px; padding-left:18px; background:url(/img/hg.png) no-repeat left center; background-size:16px 16px}
+
+.ddtkbox{ width:200px; padding:15px; background:#fff; border:1px solid #ddd; border-radius:10px; position:fixed; left:50%; margin-left:-100px; top:50%; z-index:49999}
+.ddtkbox input{ display:block; height:35px; line-height:35px; width:200px; border:1px solid #ddd; border-radius:4px; outline:0px; text-indent:10px}
+.ddtkbox a{ display:block; width:200px; height:35px; line-height:35px; text-align:center; background:#fff100; color:#111; border-radius:4px; margin-top:8px}

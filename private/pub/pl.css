@@ -1,0 +1,41 @@
+﻿.plfs16x16{display:inline-block;*zoom:1; text-align:left;overflow:hidden;vertical-align:top;width:80px;height:16px;background:url(../../img/pf16.png) repeat-x 0 -21px;}
+.plfs16x16 span{display:inline-block;*zoom:1;overflow:hidden;vertical-align:top;height:16px;background:url(../../img/pf16.png) repeat-x 0 0}
+.plfs12x12{display:inline-block;*zoom:1; text-align:left;overflow:hidden;vertical-align:top;width:60px; font-size:0px;height:12px;background:url(../../img/pf12.png) repeat-x 0 bottom;}
+.plfs12x12 span{display:inline-block;*zoom:1;overflow:hidden;vertical-align:top;font-size:0px;height:12px;background:url(../../img/pf12.png) repeat-x 0 0}
+.plfs10x10{display:inline-block;*zoom:1; text-align:left;overflow:hidden;vertical-align:top;width:50px; font-size:0px;height:10px;background:url(../../img/pf10.png) repeat-x 0 bottom;}
+.plfs10x10 span{display:inline-block;*zoom:1;overflow:hidden;vertical-align:top;font-size:0px;height:10px;background:url(../../img/pf10.png) repeat-x 0 0}
+
+
+.PL_load {width:100%;margin: 0 auto;}
+.PL_Box {width: 100%;height: 160px;border: 1px solid #ccc;transition: border linear .2s, box-shadow linear .5s;	-moz-transition: border linear .2s, -moz-box-shadow linear .5s;	-webkit-transition: border linear .2s, -webkit-box-shadow linear .5s;-moz-border-radius: 5px;-webkit-border-radius: 5px;border-radius: 5px;	background-color:#fff;overflow: hidden;	-moz-box-shadow: 0 0 5px #ccc;-webkit-box-shadow: 0 0 5px #ccc;box-shadow: 0 0 5px #ccc;position:relative;}
+.PL_Box textarea {width:96%;height: 110px;padding:6px;border:0px;outline: none;border: 0px solid #fff;resize: none;font: 13px "微软雅黑", Arial, Helvetica, sans-serif;-moz-border-radius: 5px;-webkit-border-radius: 5px;border-radius: 5px; color:#b0b0b0;}
+.PL_Foot {width: 100%;height: 35px;border-top: 1px solid #ccc;background-color: #fff;-moz-border-radius: 0 0 5px 5px;-webkit-border-radius: 0 0 5px 5px;border-radius: 0 0 5px 5px;	position:relative;}
+.imgBtn {float:left; margin-top:8px; margin-left:10px;background:url(../../img/imgs.png) no-repeat 0px -13px;height:18px;width:20px;cursor: pointer}
+.imgBtn:active {margin-top: 9px;}
+.imgBtn:hover {background-position: 0 -31px}
+
+.pfBtn {float:left; margin-top:8px; margin-left:10px;background:url(../../img/pf16.png) repeat-x 0 -21px;height:18px;width:80px;cursor: pointer}
+.pfBtn em{display:block; float:left;overflow:hidden;vertical-align:top;height:18px; width:16px;}
+.pfBtn em.s{background:url(../../img/pf16.png) repeat-x 0 0}
+
+.postBtn{position:absolute; right:0px; top:0px;	font: 15px "微软雅黑", Arial, Helvetica, sans-serif;color: #808080;	padding: 9px 20px 8px 20px; height:20px; line-height:20px;border-left: 1px solid #ccc;cursor: pointer;-moz-border-radius: 0 0 5px 0;-webkit-border-radius: 0 0 5px 0;border-radius: 0 0 5px 0;}
+.postBtn:hover {color: #333;background-color: #efefef;}
+.postBtn:active {padding: 10px 20px 6px 20px;}
+.PL_face {width: 300px;	height: 120px;border-top: 1px solid #ccc;position: absolute;left:0px; top:0px;overflow-y:auto;background-color: #fff;-moz-border-radius: 5px 5px 0 0;-webkit-border-radius: 5px 5px 0 0;border-radius: 5px 5px 0 0;	display:none}
+.PL_face img {border: 1px solid #ccc;float: left;margin-left: -1px;margin-top: -1px;position: relative;width: 24px;	height: 24px;padding: 3px 3px 3px 3px;cursor: pointer;}
+.PL_face img:hover {background-color: #efefef;}
+.PL_face img:active {padding: 4px 3px 2px 3px;}
+
+.PL_list .PL_li{ text-align:left; padding:20px 0px; border-bottom:1px dashed #dfdfdf; position:relative}
+.PL_list .PL_li .na{height:38px; padding-left:50px; text-align:left; position:relative; font-size:15px; line-height:38px}
+.PL_list .PL_li .na .tp{ width:38px; height:38px; position:absolute; left:0px; top:0px}
+.PL_list .PL_li .plnr{ padding:10px 0px; color:#5e5e5e; font-size:14px; overflow:hidden}
+.PL_list .PL_li .plnr img{ max-width:100%; cursor:pointer}
+.PL_list .PL_li .time{ padding-left:20px; color:#999}
+.PL_list .PL_li .PL_Del{ padding-left:20px; color:#999; display:none; cursor:pointer}
+.PL_list .PL_li .PL_pf{ margin:5px 0px; display:block}
+
+
+.PL_GD{ height:40px; line-height:40px; text-align:center; font-size:16px; color:#61b651; margin:10px 0px; width:100%}
+.PL_GD:hover{ background:#f5f5f5; cursor:pointer}
+
